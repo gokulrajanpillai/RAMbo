@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 160">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0e17"/>
+      <stop offset="100%" style="stop-color:#111827"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="600" height="160" rx="16" fill="url(#bg)" stroke="#1e293b" stroke-width="1"/>
+  <!-- Accent ring -->
+  <circle cx="80" cy="80" r="40" fill="none" stroke="#00e5ff" stroke-width="3" opacity="0.8" filter="url(#glow)"/>
+  <circle cx="80" cy="80" r="30" fill="#111827"/>
+  <text x="80" y="92" text-anchor="middle" font-family="Consolas,monospace" font-size="32" font-weight="bold" fill="#00e5ff" filter="url(#glow)">R</text>
+  <!-- Title -->
+  <text x="150" y="72" font-family="Segoe UI,sans-serif" font-size="42" font-weight="bold" fill="#e0e6ed" letter-spacing="4">RAMbo</text>
+  <!-- Subtitle -->
+  <text x="150" y="102" font-family="Segoe UI,sans-serif" font-size="14" fill="#7a8ba0">Lightweight Windows 11 System Monitor</text>
+  <!-- Decorative dots -->
+  <circle cx="520" cy="40" r="4" fill="#00e5ff" opacity="0.5"/>
+  <circle cx="540" cy="55" r="3" fill="#00e676" opacity="0.4"/>
+  <circle cx="555" cy="38" r="2" fill="#ff9100" opacity="0.3"/>
+  <circle cx="510" cy="120" r="3" fill="#d500f9" opacity="0.3"/>
+  <circle cx="545" cy="115" r="4" fill="#00e5ff" opacity="0.2"/>
+</svg>

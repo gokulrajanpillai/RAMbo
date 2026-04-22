@@ -1,0 +1,4 @@
+PyQt6>=6.6,<7
+psutil>=5.9,<6
+wmi>=1.5;sys_platform=="win32"
+pywin32>=306;sys_platform=="win32"
